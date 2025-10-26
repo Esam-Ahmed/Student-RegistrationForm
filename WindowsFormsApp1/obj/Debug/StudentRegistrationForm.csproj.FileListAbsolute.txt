@@ -1,0 +1,6 @@
+C:\ملفات الجامعة\Leval3\Term 1\C#\Project\StudentRegistrationForm\WindowsFormsApp1\obj\Debug\StudentRegistrationForm.csprojAssemblyReference.cache
+C:\ملفات الجامعة\Leval3\Term 1\C#\Project\StudentRegistrationForm\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmRegistration.resources
+C:\ملفات الجامعة\Leval3\Term 1\C#\Project\StudentRegistrationForm\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\ملفات الجامعة\Leval3\Term 1\C#\Project\StudentRegistrationForm\WindowsFormsApp1\obj\Debug\StudentRegistrationForm.csproj.GenerateResource.cache
+C:\ملفات الجامعة\Leval3\Term 1\C#\Project\StudentRegistrationForm\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\ملفات الجامعة\Leval3\Term 1\C#\Project\StudentRegistrationForm\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb

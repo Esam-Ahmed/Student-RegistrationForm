@@ -1,0 +1,9 @@
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csprojAssemblyReference.cache
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\ملفات الجامعة\Leval3\ترم اول\C#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmRegistration.resources
